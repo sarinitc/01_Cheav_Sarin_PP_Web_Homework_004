@@ -31,38 +31,39 @@
         <div class="text-2xl font-bold mb-4">Priority</div>
 
         <div class="flex gap-6 mb-4">
-          <button onclick="selectPriority(this, 'red')"
-            class="bg-white text-red-600 border-2 border-red-600 px-6 py-2 rounded-lg font-semibold hover:bg-red-600 hover:text-white transition">
-            High
-          </button>
+        <button onclick="selectPriority(this,'red')" 
+class="priority-btn bg-white text-red-600 border-2 border-red-600 px-6 py-2 rounded-lg font-semibold hover:bg-red-600 hover:text-white transition">
+High
+</button>
 
-          <button onclick="selectPriority(this, 'yellow')"
-            class="bg-white text-yellow-500 border-2 border-yellow-500 px-6 py-2 rounded-lg font-semibold hover:bg-yellow-500 hover:text-white transition">
-            Medium
-          </button>
+<button onclick="selectPriority(this,'yellow')" 
+class="priority-btn bg-white text-yellow-500 border-2 border-yellow-500 px-6 py-2 rounded-lg font-semibold hover:bg-yellow-500 hover:text-white transition">
+Medium
+</button>
 
-          <button onclick="selectPriority(this, 'green')"
-            class="bg-white text-green-500 border-2 border-green-500 px-6 py-2 rounded-lg font-semibold hover:bg-green-500 hover:text-white transition">
-            Low
-          </button>
+<button onclick="selectPriority(this,'green')" 
+class="priority-btn bg-white text-green-500 border-2 border-green-500 px-6 py-2 rounded-lg font-semibold hover:bg-green-500 hover:text-white transition">
+Low
+</button>
         </div>
 
         <div class="text-2xl font-bold mb-5">Status</div>
 
         <div class="flex gap-6 mb-6">
-          <button
-            class="bg-white text-cyan-600 border-2 border-cyan-600 px-6 gap-9 py-2 rounded-lg font-semibold hover:bg-cyan-600 hover:text-white transition">
-            To Do
-          </button>
 
-          <button class="bg-white text-cyan-500 border-2 border-cyan-500 px-6 py-2 rounded-lg font-semibold ">
-            Progress
-          </button>
+<button class="status-btn bg-white text-cyan-600 border-2 border-cyan-600 px-6 py-2 rounded-lg font-semibold hover:bg-cyan-600 hover:text-white transition">
+  To Do
+</button>
 
-          <button class="bg-white text-cyan-500 border-2 border-cyan-500 px-6 py-2 rounded-lg font-semibold ">
-            Done
-          </button>
-        </div>
+<button class="status-btn bg-white text-cyan-600 border-2 border-cyan-600 px-6 py-2 rounded-lg font-semibold hover:bg-cyan-600 hover:text-white transition">
+  Progress
+</button>
+
+<button class="status-btn bg-white text-cyan-600 border-2 border-cyan-600 px-6 py-2 rounded-lg font-semibold hover:bg-cyan-600 hover:text-white transition">
+  Done
+</button>
+
+</div>
       </div>
 
       <div class="flex justify-end gap-3">
@@ -79,7 +80,6 @@
     </div>
   </div>
 
-  <!-- TABLE HEADER -->
   <!-- TABLE HEADER -->
   <div
     class="grid grid-cols-4 text-2xl font-semibold items-center bg-gray-200 border border-gray-300 rounded-xl h-20 text-center w-full max-w-4xl">
